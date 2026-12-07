@@ -28,7 +28,7 @@ This project analyzes 5,000 accounts payable invoices from a company's accountin
 ## AI Disclosure
  - ChatGPT: Mainly used for matplotlib syntax,how to display the numbers and putting an M (standing for millions)
  next to it in order to make it visually appealing (Used specifically in lines 88, 115, 138). 
- Had it help me explain # what plt.gca() does as well as plt.FuncFormatter(). 
+ Had it help me explain what plt.gca() does as well as plt.FuncFormatter(). 
  Asked how to organize project files as well as the process
  of recording with zoom. Got help with correctly linking youtube video to README.
  - Github Copilot: Offered some in text suggestions mainly for 
